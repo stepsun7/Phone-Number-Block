@@ -1,0 +1,9 @@
+{
+  "clientPrincipal": {
+    "identityProvider": "aad",
+    "userId": "...",
+    "userRoles": [
+      "authenticated"
+    ]
+  }
+}
