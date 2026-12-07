@@ -1,9 +1,13 @@
 {
-  "clientPrincipal": {
-    "identityProvider": "aad",
-    "userId": "...",
-    "userRoles": [
-      "authenticated"
-    ]
+  "routes": [
+    {
+      "route": "/*",
+      "allowedRoles": ["authenticated"]
+    }
+  ],
+  "responseOverrides": {
+    "401": {
+      "redirect": "/.auth/login/aad"
+    }
   }
 }
